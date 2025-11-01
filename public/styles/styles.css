@@ -1,0 +1,8 @@
+:root {
+  --main-color: white;
+}
+
+body {
+  background-color: pink;
+  color: var(--main-color);
+}/*# sourceMappingURL=styles.css.map */

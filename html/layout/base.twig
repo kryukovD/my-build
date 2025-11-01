@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="/public/css/bootsrap-reboot.css">
+    <link rel="stylesheet" href="/public/styles/styles.css">
+    <script src="/public/scripts/jquery-3.7.1.min.js"></script>
+    <script src="/public/scripts/general.js"></script>
+
+</head>
+<body>
+<div class="wrapper">
+    {% block header %}
+        {% include '../partials/header.twig' %}
+    {% endblock %}
+    <div id="content">
+        {# Здесь контент #}
+        {% block content %}{% endblock %}
+
+    </div>
+    {% block footer %}
+        {% include '../partials/footer.twig' %}
+    {% endblock %}
+</div>
+</body>
+</html>
